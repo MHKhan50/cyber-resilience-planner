@@ -43,7 +43,7 @@ An entry is **on time** if it is fixed by its CISA due date.
 | 1.5x (9/week) | 57.6% | 57.9% | **65.2%** | 61.8% | 62.7% |
 
 The table shows the share of entries fixed by their due date. Ransomware-linked entries were on time for 83–96% under
-the ransomware policy, against 22–53% under fifo (`results/summary.md`).
+the ransomware policy, against 6–53% under fifo (`results/summary.md`).
 
 What this shows:
 1. **Average capacity is not enough.** Even at 1.5 times the average arrival rate, no policy meets more than about
