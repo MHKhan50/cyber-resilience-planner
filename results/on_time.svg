@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="400" fill="white"/>
+<text x="70" y="26" font-size="15" font-weight="bold" fill="#1a1a1a">Share of KEV entries fixed by CISA's due date</text>
+<text x="70" y="44" fill="#666">weekly fixing capacity relative to the average arrival rate; random order = dashed</text>
+<line x1="70" x2="630" y1="340.0" y2="340.0" stroke="#e5e5e5"/><text x="62" y="344.0" text-anchor="end" fill="#666">0%</text>
+<line x1="70" x2="630" y1="270.0" y2="270.0" stroke="#e5e5e5"/><text x="62" y="274.0" text-anchor="end" fill="#666">25%</text>
+<line x1="70" x2="630" y1="200.0" y2="200.0" stroke="#e5e5e5"/><text x="62" y="204.0" text-anchor="end" fill="#666">50%</text>
+<line x1="70" x2="630" y1="130.0" y2="130.0" stroke="#e5e5e5"/><text x="62" y="134.0" text-anchor="end" fill="#666">75%</text>
+<line x1="70" x2="630" y1="60.0" y2="60.0" stroke="#e5e5e5"/><text x="62" y="64.0" text-anchor="end" fill="#666">100%</text>
+<text x="70.0" y="360" text-anchor="middle" fill="#333">0.8x</text>
+<text x="256.7" y="360" text-anchor="middle" fill="#333">1.0x</text>
+<text x="443.3" y="360" text-anchor="middle" fill="#333">1.25x</text>
+<text x="630.0" y="360" text-anchor="middle" fill="#333">1.5x</text>
+<polyline points="70.0,316.3 256.7,237.1 443.3,205.7 630.0,164.3" fill="none" stroke="#777" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="70.0,330.3 256.7,257.6 443.3,226.0 630.0,178.9" fill="none" stroke="#E3A800" stroke-width="2"/>
+<circle cx="70.0" cy="330.3" r="4" fill="#E3A800" stroke="white" stroke-width="2"/>
+<circle cx="256.7" cy="257.6" r="4" fill="#E3A800" stroke="white" stroke-width="2"/>
+<circle cx="443.3" cy="226.0" r="4" fill="#E3A800" stroke="white" stroke-width="2"/>
+<circle cx="630.0" cy="178.9" r="4" fill="#E3A800" stroke="white" stroke-width="2"/>
+<polyline points="70.0,331.6 256.7,258.6 443.3,224.7 630.0,177.9" fill="none" stroke="#1F4E9C" stroke-width="2"/>
+<circle cx="70.0" cy="331.6" r="4" fill="#1F4E9C" stroke="white" stroke-width="2"/>
+<circle cx="256.7" cy="258.6" r="4" fill="#1F4E9C" stroke="white" stroke-width="2"/>
+<circle cx="443.3" cy="224.7" r="4" fill="#1F4E9C" stroke="white" stroke-width="2"/>
+<circle cx="630.0" cy="177.9" r="4" fill="#1F4E9C" stroke="white" stroke-width="2"/>
+<polyline points="70.0,295.6 256.7,229.6 443.3,198.7 630.0,157.5" fill="none" stroke="#C8102E" stroke-width="2"/>
+<circle cx="70.0" cy="295.6" r="4" fill="#C8102E" stroke="white" stroke-width="2"/>
+<circle cx="256.7" cy="229.6" r="4" fill="#C8102E" stroke="white" stroke-width="2"/>
+<circle cx="443.3" cy="198.7" r="4" fill="#C8102E" stroke="white" stroke-width="2"/>
+<circle cx="630.0" cy="157.5" r="4" fill="#C8102E" stroke="white" stroke-width="2"/>
+<polyline points="70.0,274.9 256.7,216.5 443.3,193.3 630.0,166.9" fill="none" stroke="#5FA65A" stroke-width="2"/>
+<circle cx="70.0" cy="274.9" r="4" fill="#5FA65A" stroke="white" stroke-width="2"/>
+<circle cx="256.7" cy="216.5" r="4" fill="#5FA65A" stroke="white" stroke-width="2"/>
+<circle cx="443.3" cy="193.3" r="4" fill="#5FA65A" stroke="white" stroke-width="2"/>
+<circle cx="630.0" cy="166.9" r="4" fill="#5FA65A" stroke="white" stroke-width="2"/>
+<text x="640.0" y="161.5" fill="#1a1a1a">ransomware</text>
+<text x="640.0" y="176.5" fill="#1a1a1a">vendor</text>
+<text x="640.0" y="191.5" fill="#1a1a1a">due-date</text>
+<text x="640.0" y="206.5" fill="#1a1a1a">fifo</text>
+</svg>

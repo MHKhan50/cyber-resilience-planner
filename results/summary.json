@@ -1,0 +1,232 @@
+{
+ "kev_revision": "3e9ea62",
+ "window": [
+  "2022-01-01",
+  "2026-12-04"
+ ],
+ "entries": 1503,
+ "ransomware_share": 0.18496340652029275,
+ "arrivals_per_week": 5.851501668520579,
+ "results": [
+  {
+   "capacity_factor": 0.8,
+   "capacity_per_week": 5,
+   "policy": "fifo",
+   "entries": 1503.0,
+   "on_time": 0.034759358288770054,
+   "on_time_ransomware": 0.05755395683453238,
+   "median_days_late_if_late": 205.0,
+   "overdue_days_total": 337392.0,
+   "pending_at_end": 223.0
+  },
+  {
+   "capacity_factor": 0.8,
+   "capacity_per_week": 5,
+   "policy": "due-date",
+   "entries": 1503.0,
+   "on_time": 0.030080213903743314,
+   "on_time_ransomware": 0.03237410071942446,
+   "median_days_late_if_late": 204.0,
+   "overdue_days_total": 332107.0,
+   "pending_at_end": 223.0
+  },
+  {
+   "capacity_factor": 0.8,
+   "capacity_per_week": 5,
+   "policy": "ransomware",
+   "entries": 1503.0,
+   "on_time": 0.15842245989304812,
+   "on_time_ransomware": 0.8273381294964028,
+   "median_days_late_if_late": 229.0,
+   "overdue_days_total": 335812.0,
+   "pending_at_end": 223.0
+  },
+  {
+   "capacity_factor": 0.8,
+   "capacity_per_week": 5,
+   "policy": "vendor",
+   "entries": 1503.0,
+   "on_time": 0.232620320855615,
+   "on_time_ransomware": 0.1474820143884892,
+   "median_days_late_if_late": 157.0,
+   "overdue_days_total": 339047.0,
+   "pending_at_end": 223.0
+  },
+  {
+   "capacity_factor": 0.8,
+   "capacity_per_week": 5,
+   "policy": "random",
+   "entries": 1503.0,
+   "on_time": 0.08469251336898395,
+   "on_time_ransomware": 0.10413669064748203,
+   "median_days_late_if_late": 163.725,
+   "overdue_days_total": 336176.05,
+   "pending_at_end": 223.0
+  },
+  {
+   "capacity_factor": 1.0,
+   "capacity_per_week": 6,
+   "policy": "fifo",
+   "entries": 1503.0,
+   "on_time": 0.29411764705882354,
+   "on_time_ransomware": 0.22302158273381295,
+   "median_days_late_if_late": 144.5,
+   "overdue_days_total": 155209.0,
+   "pending_at_end": 53.0
+  },
+  {
+   "capacity_factor": 1.0,
+   "capacity_per_week": 6,
+   "policy": "due-date",
+   "entries": 1503.0,
+   "on_time": 0.2907754010695187,
+   "on_time_ransomware": 0.2158273381294964,
+   "median_days_late_if_late": 144.0,
+   "overdue_days_total": 150162.0,
+   "pending_at_end": 53.0
+  },
+  {
+   "capacity_factor": 1.0,
+   "capacity_per_week": 6,
+   "policy": "ransomware",
+   "entries": 1503.0,
+   "on_time": 0.39438502673796794,
+   "on_time_ransomware": 0.9136690647482014,
+   "median_days_late_if_late": 177.0,
+   "overdue_days_total": 153005.0,
+   "pending_at_end": 53.0
+  },
+  {
+   "capacity_factor": 1.0,
+   "capacity_per_week": 6,
+   "policy": "vendor",
+   "entries": 1503.0,
+   "on_time": 0.4411764705882353,
+   "on_time_ransomware": 0.3381294964028777,
+   "median_days_late_if_late": 108.0,
+   "overdue_days_total": 157028.0,
+   "pending_at_end": 53.0
+  },
+  {
+   "capacity_factor": 1.0,
+   "capacity_per_week": 6,
+   "policy": "random",
+   "entries": 1503.0,
+   "on_time": 0.36758021390374335,
+   "on_time_ransomware": 0.29460431654676256,
+   "median_days_late_if_late": 90.05,
+   "overdue_days_total": 154913.4,
+   "pending_at_end": 53.0
+  },
+  {
+   "capacity_factor": 1.25,
+   "capacity_per_week": 7,
+   "policy": "fifo",
+   "entries": 1503.0,
+   "on_time": 0.4070855614973262,
+   "on_time_ransomware": 0.3597122302158273,
+   "median_days_late_if_late": 102.0,
+   "overdue_days_total": 101816.0,
+   "pending_at_end": 37.0
+  },
+  {
+   "capacity_factor": 1.25,
+   "capacity_per_week": 7,
+   "policy": "due-date",
+   "entries": 1503.0,
+   "on_time": 0.4117647058823529,
+   "on_time_ransomware": 0.3381294964028777,
+   "median_days_late_if_late": 99.0,
+   "overdue_days_total": 97534.0,
+   "pending_at_end": 37.0
+  },
+  {
+   "capacity_factor": 1.25,
+   "capacity_per_week": 7,
+   "policy": "ransomware",
+   "entries": 1503.0,
+   "on_time": 0.5046791443850267,
+   "on_time_ransomware": 0.9532374100719424,
+   "median_days_late_if_late": 127.0,
+   "overdue_days_total": 100021.0,
+   "pending_at_end": 37.0
+  },
+  {
+   "capacity_factor": 1.25,
+   "capacity_per_week": 7,
+   "policy": "vendor",
+   "entries": 1503.0,
+   "on_time": 0.5240641711229946,
+   "on_time_ransomware": 0.42805755395683454,
+   "median_days_late_if_late": 87.0,
+   "overdue_days_total": 102263.0,
+   "pending_at_end": 37.0
+  },
+  {
+   "capacity_factor": 1.25,
+   "capacity_per_week": 7,
+   "policy": "random",
+   "entries": 1503.0,
+   "on_time": 0.4797794117647058,
+   "on_time_ransomware": 0.4264388489208633,
+   "median_days_late_if_late": 74.4,
+   "overdue_days_total": 101447.05,
+   "pending_at_end": 37.0
+  },
+  {
+   "capacity_factor": 1.5,
+   "capacity_per_week": 9,
+   "policy": "fifo",
+   "entries": 1503.0,
+   "on_time": 0.5755347593582888,
+   "on_time_ransomware": 0.5251798561151079,
+   "median_days_late_if_late": 85.0,
+   "overdue_days_total": 51389.0,
+   "pending_at_end": 9.0
+  },
+  {
+   "capacity_factor": 1.5,
+   "capacity_per_week": 9,
+   "policy": "due-date",
+   "entries": 1503.0,
+   "on_time": 0.5788770053475936,
+   "on_time_ransomware": 0.5,
+   "median_days_late_if_late": 85.0,
+   "overdue_days_total": 48918.0,
+   "pending_at_end": 9.0
+  },
+  {
+   "capacity_factor": 1.5,
+   "capacity_per_week": 9,
+   "policy": "ransomware",
+   "entries": 1503.0,
+   "on_time": 0.6517379679144385,
+   "on_time_ransomware": 0.9640287769784173,
+   "median_days_late_if_late": 107.0,
+   "overdue_days_total": 50935.0,
+   "pending_at_end": 9.0
+  },
+  {
+   "capacity_factor": 1.5,
+   "capacity_per_week": 9,
+   "policy": "vendor",
+   "entries": 1503.0,
+   "on_time": 0.6183155080213903,
+   "on_time_ransomware": 0.5539568345323741,
+   "median_days_late_if_late": 52.0,
+   "overdue_days_total": 51119.0,
+   "pending_at_end": 9.0
+  },
+  {
+   "capacity_factor": 1.5,
+   "capacity_per_week": 9,
+   "policy": "random",
+   "entries": 1503.0,
+   "on_time": 0.6274398395721926,
+   "on_time_ransomware": 0.5890287769784173,
+   "median_days_late_if_late": 60.0,
+   "overdue_days_total": 51637.6,
+   "pending_at_end": 9.0
+  }
+ ]
+}
