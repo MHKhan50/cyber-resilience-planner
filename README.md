@@ -1,5 +1,7 @@
 # Cyber Resilience Planner
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128668.svg)](https://doi.org/10.5281/zenodo.25128668)
+
 **A security team can only fix so many vulnerabilities a week. Replaying the real stream of CISA's Known Exploited
 Vulnerabilities (KEV), which ordering rule meets the most remediation deadlines, and what happens when the team falls
 behind?**
