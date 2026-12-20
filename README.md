@@ -75,3 +75,9 @@ PYTHONPATH=src python3 -m resplan.cli --kev known_exploited_vulnerabilities.csv 
 
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. KEV data: CISA, public domain.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
