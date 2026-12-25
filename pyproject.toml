@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cyber-resilience-planner"
-version = "0.1.0"
-description = "Patch-queue policies replayed on the real CISA Known Exploited Vulnerabilities stream: who meets the due dates, and what overload does to each policy."
-requires-python = ">=3.9"
+version = "0.2.0"
+description = "Patch-queue policies replayed on the real CISA Known Exploited Vulnerabilities stream: deadlines met, overload, surge capacity and hindsight in ransomware flags."
+requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Muzammal Hussain"}]
-dependencies = ["numpy", "pandas"]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
